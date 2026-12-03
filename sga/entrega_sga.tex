@@ -1,0 +1,26 @@
+% PDF de UNA pagina para subir al SGA (caratula con el enlace al repositorio)
+% Compilar desde la raiz del repo:  pdflatex -output-directory=sga sga/entrega_sga.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\definecolor{uteqLink}{HTML}{3A7CA5}
+\pagestyle{empty}
+
+\newcommand{\evaluador}{RIVAS PILOSO DAYVER YAHIR}
+\newcommand{\miequipo}{[Nombre de tu equipo]}
+\newcommand{\mitema}{[T?]}
+\newcommand{\fechaentrega}{2 de diciembre de 2026 (Semana VI)}
+\newcommand{\repourl}{https://github.com/drivasp/coevaluacion-exp-isr701}
+\newcommand{\rutalogo}{img/logo_uteq.png}
+
+\begin{document}
+\input{caratula}
+\end{document}

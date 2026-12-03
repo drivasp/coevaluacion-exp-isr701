@@ -1,0 +1,50 @@
+%============================================================
+% CARATULA (estilo UTEQ con marco). Se usa en informe.tex y en sga/entrega_sga.tex
+% Requiere: graphicx, xurl, hyperref, tikz y los macros de datos definidos antes de \input
+%============================================================
+\begin{titlepage}
+\begin{tikzpicture}[remember picture,overlay]
+  \draw[line width=0.6pt]
+    ([xshift=1.4cm,yshift=-1.4cm]current page.north west)
+    rectangle
+    ([xshift=-1.4cm,yshift=1.4cm]current page.south east);
+\end{tikzpicture}
+\fontfamily{phv}\selectfont\urlstyle{same}
+\centering
+\vspace*{2.2cm}
+
+\includegraphics[width=4.6cm]{\rutalogo}\par
+\vspace{1.4cm}
+
+{\Large\bfseries UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO\par}
+\vspace{0.6cm}
+{\large FACULTAD DE CIENCIAS DE LA COMPUTACIÓN\par}
+\vspace{0.35cm}
+{\large CARRERA DE SOFTWARE\par}
+\vspace{1.1cm}
+
+{\large\bfseries APLICACIONES DISTRIBUIDAS (ISR-701)\par}
+\vspace{0.35cm}
+{\large Séptimo nivel -- Paralelo B\par}
+\vspace{0.35cm}
+{\large GA-EXP-02-FORM --- Coevaluación de la exposición del Primer Corte\par}
+\vspace{1.3cm}
+
+{\large\bfseries Estudiante:\par}
+\vspace{0.3cm}
+{\large \evaluador\par}
+\vspace{0.25cm}
+{\normalsize Equipo: \miequipo{} (tema \mitema)\par}
+
+\vfill
+\begin{flushleft}
+\hspace*{2.2cm}\begin{minipage}{12cm}
+\small
+GitHub: \textcolor{uteqLink}{\url{\repourl}}\\
+Docente: Gleiston Cicerón Guerrero Ulloa, PhD\\
+Fecha: \fechaentrega\\
+Periodo académico: SPA 2026-2027
+\end{minipage}
+\end{flushleft}
+\vspace{2.6cm}
+\end{titlepage}
